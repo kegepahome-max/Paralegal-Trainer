@@ -1,5 +1,7 @@
 
-/* GENERAL */
+/* =========================
+   GENERAL
+========================= */
 
 * {
     margin: 0;
@@ -34,11 +36,13 @@ a {
 }
 
 
-/* HEADER */
+/* =========================
+   HEADER AND LOGO
+========================= */
 
 .header {
-    min-height: 95px;
-    padding: 12px 4%;
+    min-height: 90px;
+    padding: 12px 5%;
     background: var(--navy);
     color: white;
 
@@ -51,15 +55,45 @@ a {
 .logo {
     display: flex;
     align-items: center;
+    gap: 12px;
     flex-shrink: 0;
+
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 1px;
+    white-space: nowrap;
 }
 
-.logo-image {
-    width: 150px;
-    height: 75px;
-    object-fit: contain;
+.logo-icon {
+    width: 45px;
+    height: 45px;
+
+    border: 2px solid var(--gold);
+
+    display: grid;
+    place-items: center;
+
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.logo-text {
     display: block;
 }
+
+.logo-text small {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
 
 nav {
     display: flex;
@@ -71,8 +105,8 @@ nav {
 nav a {
     color: #e0e5ec;
     font-size: 14px;
-    transition: 0.2s;
     white-space: nowrap;
+    transition: 0.2s;
 }
 
 nav a:hover {
@@ -80,7 +114,9 @@ nav a:hover {
 }
 
 
-/* ACCOUNT BUTTONS */
+/* =========================
+   LOGIN AND SIGNUP
+========================= */
 
 .account-buttons {
     display: flex;
@@ -103,10 +139,13 @@ nav a:hover {
 .signup {
     background: var(--gold);
     color: var(--navy);
+
     padding: 11px 22px;
+
     font-size: 13px;
     font-weight: bold;
     white-space: nowrap;
+
     transition: 0.2s;
 }
 
@@ -115,11 +154,13 @@ nav a:hover {
 }
 
 
-/* HERO BANNER */
+/* =========================
+   HERO SECTION
+========================= */
 
 .hero {
-    min-height: 570px;
-    padding: 90px 9%;
+    min-height: 650px;
+    padding: 85px 9%;
 
     display: flex;
     align-items: center;
@@ -136,7 +177,7 @@ nav a:hover {
 }
 
 .hero-content {
-    max-width: 650px;
+    max-width: 750px;
 }
 
 .eyebrow,
@@ -159,23 +200,50 @@ nav a:hover {
     color: var(--gold-light);
 }
 
-.hero-content > p:not(.eyebrow) {
+.hero-description {
     color: #d4dce7;
-    max-width: 530px;
+    max-width: 570px;
     margin-bottom: 30px;
 }
 
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
+
+/* =========================
+   ABOUT INSIDE HERO
+========================= */
+
+.hero-about {
+    margin-top: 30px;
+    max-width: 700px;
 }
+
+.hero-about .section-label {
+    margin-bottom: 10px;
+}
+
+.hero-about h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-about p:not(.section-label) {
+    color: #cbd5e1;
+    margin-bottom: 23px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
 
 .button {
     display: inline-block;
     padding: 13px 23px;
+
     font-size: 13px;
     font-weight: bold;
+
     transition: 0.2s;
 }
 
@@ -198,8 +266,17 @@ nav a:hover {
     background: rgba(201, 164, 92, 0.15);
 }
 
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
 
-/* SERVICES */
+
+/* =========================
+   SERVICES
+========================= */
 
 .services {
     padding: 85px 7%;
@@ -207,8 +284,7 @@ nav a:hover {
     text-align: center;
 }
 
-.services h2,
-.about h2 {
+.services h2 {
     font-family: Georgia, serif;
     font-size: 38px;
     margin-bottom: 40px;
@@ -218,7 +294,9 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
+
     text-align: left;
+
     max-width: 1100px;
     margin: 0 auto;
 }
@@ -226,14 +304,17 @@ nav a:hover {
 .service-card {
     background: white;
     padding: 35px;
+
     border: 1px solid #e5e9ef;
     border-bottom: 3px solid transparent;
+
     transition: 0.25s;
 }
 
 .service-card:hover {
     transform: translateY(-5px);
     border-bottom-color: var(--gold);
+
     box-shadow: 0 12px 30px rgba(7, 26, 51, 0.08);
 }
 
@@ -258,35 +339,16 @@ nav a:hover {
 .learn-more {
     display: inline-block;
     margin-top: 22px;
+
     color: #9a762f;
     font-size: 13px;
     font-weight: bold;
 }
 
 
-/* ABOUT SECTION */
-
-.about {
-    padding: 90px 9%;
-    background: var(--navy);
-    color: white;
-}
-
-.about-content {
-    max-width: 700px;
-}
-
-.about h2 {
-    margin-bottom: 20px;
-}
-
-.about p:not(.section-label) {
-    color: #cbd5e1;
-    margin-bottom: 28px;
-}
-
-
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
 
 footer {
     background: #041225;
@@ -312,12 +374,15 @@ footer {
 .copyright {
     border-top: 1px solid #26364b;
     padding-top: 20px;
+
     color: #8997a9;
     font-size: 12px;
 }
 
 
-/* TABLET */
+/* =========================
+   TABLET
+========================= */
 
 @media (max-width: 900px) {
 
@@ -336,7 +401,9 @@ footer {
 }
 
 
-/* MOBILE */
+/* =========================
+   MOBILE
+========================= */
 
 @media (max-width: 600px) {
 
@@ -345,9 +412,17 @@ footer {
         gap: 15px;
     }
 
-    .logo-image {
-        width: 115px;
-        height: 60px;
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .logo-text small {
+        font-size: 9px;
     }
 
     .account-buttons {
@@ -367,7 +442,7 @@ footer {
     }
 
     .hero {
-        min-height: 480px;
+        min-height: auto;
         padding: 65px 7%;
     }
 
@@ -375,12 +450,15 @@ footer {
         font-size: 43px;
     }
 
+    .hero-about h2 {
+        font-size: 30px;
+    }
+
     .services {
         padding: 65px 7%;
     }
 
-    .services h2,
-    .about h2 {
+    .services h2 {
         font-size: 30px;
     }
 
@@ -392,32 +470,8 @@ footer {
         padding: 28px;
     }
 
-    .about {
-        padding: 65px 7%;
-    }
-
     footer {
         padding: 35px 7% 20px;
     }
-
-    .hero-about {
-    margin-top: 35px;
-    max-width: 700px;
-}
-
-.hero-about h2 {
-    font-family: Georgia, serif;
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.hero-about p:not(.section-label) {
-    color: #cbd5e1;
-    margin-bottom: 20px;
-}
-
-.hero-about .section-label {
-    margin-bottom: 10px;
-}
 
 }
