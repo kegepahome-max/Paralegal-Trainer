@@ -472,3 +472,48 @@ footer {
     }
 
 }
+/* ABOUT OUR PLATFORM - SEPARATE SECTION */
+
+.about-section {
+    background: var(--navy-light);
+    color: white;
+    padding: 75px 9%;
+}
+
+.about-content {
+    max-width: 850px;
+}
+
+.about-section h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.about-section p:not(.section-label) {
+    color: #d4dce7;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.about-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 55px 7%;
+    }
+
+    .about-section h2 {
+        font-size: 32px;
+    }
+
+    .about-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
