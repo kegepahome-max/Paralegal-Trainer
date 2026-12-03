@@ -153,7 +153,7 @@ nav a:hover {
 
 
 /* =========================
-   HERO
+   MAIN HERO
 ========================= */
 
 .hero {
@@ -202,33 +202,8 @@ nav a:hover {
 .hero-description {
     color: #d4dce7;
     max-width: 570px;
-    margin-bottom: 30px;
-}
-
-
-/* =========================
-   ABOUT INSIDE HERO
-========================= */
-
-.hero-about {
-    margin-top: 30px;
-    max-width: 750px;
-}
-
-.hero-about .section-label {
-    margin-bottom: 10px;
-}
-
-.hero-about h2 {
-    font-family: Georgia, serif;
-    font-size: 36px;
-    line-height: 1.2;
-    margin-bottom: 12px;
-}
-
-.hero-about p:not(.section-label) {
-    color: #cbd5e1;
     margin-bottom: 0;
+    font-size: 17px;
 }
 
 
@@ -264,17 +239,45 @@ nav a:hover {
     background: rgba(201, 164, 92, 0.15);
 }
 
-.hero-buttons {
+
+/* =========================
+   ABOUT OUR PLATFORM
+========================= */
+
+.about-section {
+    background: var(--navy-light);
+    color: white;
+    padding: 75px 9%;
+}
+
+.about-content {
+    max-width: 850px;
+}
+
+.about-section h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.about-section p:not(.section-label) {
+    color: #d4dce7;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.about-buttons {
     display: flex;
     align-items: center;
     gap: 15px;
     flex-wrap: wrap;
-    margin-top: 25px;
 }
 
 
 /* =========================
-   SERVICES
+   LEARNING SERVICES
 ========================= */
 
 .services {
@@ -293,22 +296,28 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
+
     text-align: left;
+
     max-width: 1100px;
     margin: 0 auto;
 }
 
 .service-card {
+    display: block;
     background: white;
     padding: 35px;
+
     border: 1px solid #e5e9ef;
     border-bottom: 3px solid transparent;
+
     transition: 0.25s;
 }
 
 .service-card:hover {
     transform: translateY(-5px);
     border-bottom-color: var(--gold);
+
     box-shadow: 0 12px 30px rgba(7, 26, 51, 0.08);
 }
 
@@ -333,6 +342,7 @@ nav a:hover {
 .learn-more {
     display: inline-block;
     margin-top: 22px;
+
     color: #9a762f;
     font-size: 13px;
     font-weight: bold;
@@ -367,6 +377,7 @@ footer {
 .copyright {
     border-top: 1px solid #26364b;
     padding-top: 20px;
+
     color: #8997a9;
     font-size: 12px;
 }
@@ -407,6 +418,7 @@ footer {
     .logo-icon {
         width: 40px;
         height: 40px;
+        font-size: 17px;
     }
 
     .logo {
@@ -434,7 +446,7 @@ footer {
     }
 
     .hero {
-        min-height: auto;
+        min-height: 480px;
         padding: 65px 7%;
     }
 
@@ -442,11 +454,23 @@ footer {
         font-size: 43px;
     }
 
-    .hero-about h2 {
-        font-size: 30px;
+    .hero-description {
+        font-size: 15px;
     }
 
-    .hero-buttons {
+    .about-section {
+        padding: 55px 7%;
+    }
+
+    .about-section h2 {
+        font-size: 32px;
+    }
+
+    .about-section p:not(.section-label) {
+        font-size: 15px;
+    }
+
+    .about-buttons {
         flex-direction: column;
         align-items: stretch;
     }
@@ -471,49 +495,4 @@ footer {
         padding: 35px 7% 20px;
     }
 
-}
-/* ABOUT OUR PLATFORM - SEPARATE SECTION */
-
-.about-section {
-    background: var(--navy-light);
-    color: white;
-    padding: 75px 9%;
-}
-
-.about-content {
-    max-width: 850px;
-}
-
-.about-section h2 {
-    font-family: Georgia, serif;
-    font-size: 42px;
-    margin-bottom: 18px;
-}
-
-.about-section p:not(.section-label) {
-    color: #d4dce7;
-    font-size: 18px;
-    line-height: 1.8;
-    margin-bottom: 28px;
-}
-
-.about-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-@media (max-width: 600px) {
-    .about-section {
-        padding: 55px 7%;
-    }
-
-    .about-section h2 {
-        font-size: 32px;
-    }
-
-    .about-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
 }
