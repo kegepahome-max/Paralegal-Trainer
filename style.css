@@ -855,3 +855,276 @@ footer {
     }
 
 }
+
+
+/* =========================
+   DOWNLOAD & BUY MATERIALS
+========================= */
+
+.materials-hero {
+    min-height: 430px;
+    padding: 85px 9%;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 26, 51, 0.96),
+            rgba(7, 26, 51, 0.72)
+        ),
+        url("homepage-banner.png") center / cover no-repeat;
+}
+
+.materials-hero-content {
+    max-width: 780px;
+}
+
+.materials-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.materials-hero h1 span {
+    color: var(--gold-light);
+}
+
+.materials-hero-content > p:not(.section-label) {
+    max-width: 650px;
+    color: #d4dce7;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+
+/* INTRODUCTION */
+
+.materials-intro {
+    padding: 75px 9%;
+    text-align: center;
+    background: white;
+}
+
+.materials-intro h2 {
+    max-width: 750px;
+    margin: 0 auto 18px;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+.materials-intro > p:not(.section-label) {
+    max-width: 750px;
+    margin: 0 auto;
+    color: var(--grey);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* RESOURCE SECTIONS */
+
+.materials-section {
+    padding: 85px 7%;
+    background: var(--light);
+}
+
+.materials-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.materials-section h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.materials-description {
+    color: var(--grey);
+    margin-bottom: 38px;
+    max-width: 700px;
+}
+
+
+/* MATERIAL CARDS */
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.material-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: white;
+    padding: 35px;
+    border: 1px solid #e5e9ef;
+    border-bottom: 3px solid transparent;
+    transition: 0.25s;
+}
+
+.material-card:hover {
+    transform: translateY(-5px);
+    border-bottom-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(7, 26, 51, 0.08);
+}
+
+.material-tag {
+    display: inline-block;
+    color: #96712e;
+    background: #f6f0e3;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.material-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    line-height: 1.35;
+    margin-bottom: 15px;
+}
+
+.material-card p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.material-button {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 12px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.material-button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.material-card small {
+    display: block;
+    color: #8993a1;
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+
+/* PAID MATERIALS */
+
+.paid-materials {
+    background: white;
+}
+
+
+/* NOTICE */
+
+.materials-notice {
+    padding: 55px 9%;
+    background: #f5f7fa;
+    border-top: 1px solid #e5e9ef;
+}
+
+.materials-notice h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.materials-notice p {
+    max-width: 850px;
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+
+/* FINAL CTA */
+
+.materials-cta {
+    padding: 80px 9%;
+    background: var(--navy-light);
+    color: white;
+    text-align: center;
+}
+
+.materials-cta h2 {
+    max-width: 750px;
+    margin: 0 auto 18px;
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+.materials-cta > p:not(.section-label) {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #cbd5e1;
+}
+
+
+/* MATERIALS PAGE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .materials-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .materials-hero {
+        min-height: 380px;
+        padding: 65px 7%;
+    }
+
+    .materials-hero h1 {
+        font-size: 42px;
+    }
+
+    .materials-hero-content > p:not(.section-label) {
+        font-size: 15px;
+    }
+
+    .materials-intro,
+    .materials-section {
+        padding: 60px 7%;
+    }
+
+    .materials-intro h2,
+    .materials-section h2 {
+        font-size: 30px;
+    }
+
+    .material-card {
+        padding: 27px;
+    }
+
+    .materials-notice {
+        padding: 45px 7%;
+    }
+
+    .materials-cta {
+        padding: 60px 7%;
+    }
+
+    .materials-cta h2 {
+        font-size: 30px;
+    }
+
+}
