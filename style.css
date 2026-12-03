@@ -475,3 +475,79 @@ footer {
     }
 
 }
+/* ORIGINAL CSS LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    color: white;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--gold);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-text {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.3;
+}
+
+.logo-text small {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+/* ABOUT SECTION */
+
+.hero-about {
+    margin-top: 25px;
+}
+
+.hero-about h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero-about p:not(.section-label) {
+    color: #cbd5e1;
+    margin-bottom: 0;
+}
+
+/* BUTTON ALIGNMENT */
+
+.hero-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
