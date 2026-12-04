@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Paralegal Trainer</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f4f6f9;
+      font-family: Arial, sans-serif;
+    }
+
+    .signup-container {
+      max-width: 430px;
+      margin: 65px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    }
+
+    .signup-container h1 {
+      text-align: center;
+      color: #173b62;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    .signup-container label {
+      display: block;
+      margin: 17px 0 7px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .signup-container input {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d5dbe3;
+      border-radius: 7px;
+      font-size: 15px;
+    }
+
+    .signup-container input:focus {
+      outline: none;
+      border-color: #173b62;
+    }
+
+    .signup-container button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 14px;
+      border: none;
+      border-radius: 7px;
+      background: #173b62;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .signup-container button:hover {
+      background: #245580;
+    }
+
+    .login-link {
+      text-align: center;
+      margin-top: 22px;
+      color: #666;
+    }
+
+    .login-link a {
+      color: #173b62;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    #message {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 550px) {
+      .signup-container {
+        margin: 30px 15px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="signup-container">
+    <h1>Create Your Account</h1>
+    <p class="subtitle">Join Paralegal Trainer</p>
+
+    <form id="signupForm">
+
+      <label for="fullName">Full Name</label>
+      <input
+        type="text"
+        id="fullName"
+        placeholder="Enter your full name"
+        required
+      >
+
+      <label for="email">Email Address</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter your email"
+        required
+      >
+
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Create a password"
+        minlength="8"
+        required
+      >
+
+      <label for="confirmPassword">Confirm Password</label>
+      <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Enter your password again"
+        required
+      >
+
+      <button type="submit">Create Account</button>
+
+      <p id="message" role="status"></p>
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a href="login.html">Log In</a>
+    </p>
+  </main>
+
+  <script type="module">
+    // Account creation will be connected to Supabase
+    // after the project URL and public anon key are configured.
+
+    const form = document.getElementById("signupForm");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("fullName").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+      const confirmPassword =
+        document.getElementById("confirmPassword").value;
+
+      if (password !== confirmPassword) {
+        message.textContent = "Passwords do not match.";
+        message.style.color = "red";
+        return;
+      }
+
+      message.textContent =
+        "The signup design is ready. Connect Supabase to create real accounts.";
+      message.style.color = "#173b62";
+    });
+  </script>
+
+</body>
+</html>
