@@ -1,7 +1,7 @@
 
 /* ========================================
-   PARALEGAL TRAINER - COMPLETE STYLESHEET
-   White / Navy / Grey / Black
+   PARALEGAL TRAINER - MAIN STYLESHEET
+   WHITE / NAVY / GREY / BLACK
 ======================================== */
 
 /* GENERAL */
@@ -38,8 +38,8 @@ a {
     text-decoration: none;
 }
 
-button, a {
-    -webkit-tap-highlight-color: transparent;
+button {
+    font-family: inherit;
 }
 
 /* HEADER */
@@ -49,13 +49,10 @@ button, a {
     background: var(--white);
     color: var(--navy);
     border-bottom: 1px solid var(--border);
-    box-shadow: 0 3px 14px rgba(20, 43, 73, 0.05);
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    position: relative;
-    z-index: 10;
 }
 
 .logo {
@@ -106,7 +103,6 @@ button, a {
     color: var(--navy);
     font-size: 14px;
     font-weight: 600;
-    transition: color 0.25s ease;
 }
 
 .header nav a:hover {
@@ -132,12 +128,10 @@ button, a {
     border-radius: 6px;
     font-size: 14px;
     font-weight: 600;
-    transition: background 0.25s ease, transform 0.25s ease;
 }
 
 .signup:hover {
     background: var(--navy-light);
-    transform: translateY(-2px);
 }
 
 /* HERO SECTION */
@@ -146,8 +140,11 @@ button, a {
     padding: 100px 8%;
     display: flex;
     align-items: center;
-    background:
-        linear-gradient(110deg, #ffffff 0%, #f1f4f7 100%);
+    background: linear-gradient(
+        110deg,
+        #ffffff 0%,
+        #f1f4f7 100%
+    );
     position: relative;
     overflow: hidden;
 }
@@ -172,7 +169,6 @@ button, a {
     max-width: 750px;
     position: relative;
     z-index: 1;
-    animation: fadeUp 0.9s ease both;
 }
 
 .eyebrow,
@@ -243,9 +239,9 @@ button, a {
     border-radius: 6px;
     font-size: 14px;
     font-weight: bold;
-    transition: 0.25s ease;
 }
 
+/* Kept this class name for existing HTML compatibility */
 .gold-button {
     background: var(--navy);
     color: var(--white);
@@ -255,7 +251,6 @@ button, a {
 .gold-button:hover {
     background: var(--navy-light);
     border-color: var(--navy-light);
-    transform: translateY(-3px);
 }
 
 .outline-button {
@@ -267,7 +262,6 @@ button, a {
 .outline-button:hover {
     background: var(--light-grey);
     border-color: var(--navy);
-    transform: translateY(-3px);
 }
 
 /* SERVICES SECTION */
@@ -307,12 +301,6 @@ button, a {
     flex-direction: column;
     align-items: flex-start;
     box-shadow: 0 5px 20px rgba(20, 43, 73, 0.035);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.service-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 15px 35px rgba(20, 43, 73, 0.10);
 }
 
 .number {
@@ -343,31 +331,31 @@ button, a {
     font-size: 14px;
     font-weight: bold;
     margin-top: auto;
-    transition: color 0.2s ease;
 }
 
-.service-card:hover .learn-more {
+.learn-more:hover {
     color: var(--navy);
 }
 
-/* FOOTER */
+/* FOOTER - SIMPLE */
 footer {
     background: var(--black);
     color: var(--white);
-    padding: 55px 8% 22px;
+    padding: 35px 8% 20px;
+    text-align: center;
 }
 
 .footer-content {
     max-width: 1100px;
     margin: 0 auto;
-    padding-bottom: 35px;
+    padding-bottom: 20px;
 }
 
 .footer-brand h3 {
     color: var(--white);
-    font-size: 20px;
-    letter-spacing: 1.5px;
-    margin-bottom: 10px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
 }
 
 .footer-brand p {
@@ -378,34 +366,11 @@ footer {
 .copyright {
     max-width: 1100px;
     margin: 0 auto;
-    padding-top: 20px;
+    padding-top: 15px;
     border-top: 1px solid #303b48;
     color: #9aa7b5;
-    font-size: 13px;
+    font-size: 12px;
     text-align: center;
-}
-
-/* SCROLL ANIMATIONS */
-.reveal {
-    opacity: 0;
-    transform: translateY(35px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
 }
 
 /* RESPONSIVE DESIGN */
@@ -492,22 +457,6 @@ footer {
     }
 
     footer {
-        padding: 45px 6% 20px;
-    }
-}
-
-/* ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-    }
-
-    .reveal {
-        opacity: 1;
-        transform: none;
+        padding: 30px 6% 18px;
     }
 }
