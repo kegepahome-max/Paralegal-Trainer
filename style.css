@@ -1308,3 +1308,212 @@ body {
         font-size: 34px;
     }
 }
+
+
+/* ========================================
+   THREE-STEP STUDY JOURNEY
+======================================== */
+
+.study-journey {
+    padding: 90px 8%;
+    background: #f5f7fa;
+}
+
+.study-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.study-heading h2 {
+    color: #142d4e;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.study-heading > p:last-child {
+    color: #667085;
+    line-height: 1.7;
+}
+
+.study-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.study-card {
+    box-sizing: border-box;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e2e7ee;
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.featured-study-card {
+    border: 2px solid #c5a45b;
+}
+
+.study-icon {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.study-icon > span {
+    color: #b18b3e;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.study-symbol {
+    width: 55px;
+    height: 55px;
+    background: #edf2f8;
+    color: #17365a;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.study-step {
+    color: #a88949;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.study-card h3 {
+    color: #17365a;
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+    overflow-wrap: break-word;
+}
+
+.study-card > p:not(.study-step) {
+    color: #667085;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    overflow-wrap: break-word;
+}
+
+.study-link {
+    color: #17365a;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.study-link:hover {
+    color: #b18b3e;
+}
+
+.study-coming-soon {
+    color: #8a6b30;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+.study-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    text-align: center;
+    color: #17365a;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+
+/* ========================================
+   HOMEPAGE CALL TO ACTION
+======================================== */
+
+.home-cta {
+    background: #142d4e;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.home-cta-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.home-cta .section-label {
+    color: #d6b66d;
+}
+
+.home-cta h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.home-cta p:not(.section-label) {
+    color: #dce3ec;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+
+/* ========================================
+   STUDY JOURNEY RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 850px) {
+
+    .study-journey {
+        padding: 70px 5%;
+    }
+
+    .study-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .study-heading h2,
+    .home-cta h2 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .study-journey {
+        padding: 55px 20px;
+    }
+
+    .study-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .study-card {
+        padding: 26px;
+    }
+
+    .study-heading h2,
+    .home-cta h2 {
+        font-size: 27px;
+    }
+
+    .home-cta {
+        padding: 60px 22px;
+    }
+
+}
