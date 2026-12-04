@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log In | Paralegal Trainer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            background: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-container {
+            max-width: 430px;
+            margin: 65px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .login-container h1 {
+            text-align: center;
+            color: #173b62;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .login-container label {
+            display: block;
+            margin: 17px 0 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .login-container input {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d5dbe3;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        .login-container input:focus {
+            outline: none;
+            border-color: #173b62;
+        }
+
+        .forgot-password {
+            display: block;
+            text-align: right;
+            margin-top: 12px;
+            color: #173b62;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        .login-container button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            border: none;
+            border-radius: 7px;
+            background: #173b62;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background: #245580;
+        }
+
+        .signup-link {
+            text-align: center;
+            margin-top: 22px;
+            color: #666;
+        }
+
+        .signup-link a {
+            color: #173b62;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 550px) {
+            .login-container {
+                margin: 30px 15px;
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <h1>Welcome Back</h1>
+
+        <p class="subtitle">
+            Log in to Paralegal Trainer
+        </p>
+
+        <form id="loginForm">
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <a href="forgot-password.html" class="forgot-password">
+                Forgot Password?
+            </a>
+
+            <button type="submit">
+                Log In
+            </button>
+
+            <p id="message" role="status"></p>
+
+        </form>
+
+        <p class="signup-link">
+            Don't have an account?
+            <a href="signup.html">Sign Up</a>
+        </p>
+
+    </main>
+
+    <script>
+        const form = document.getElementById("loginForm");
+        const message = document.getElementById("message");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            message.textContent =
+                "Login system is not connected yet. Supabase setup is required.";
+
+            message.style.color = "#173b62";
+        });
+    </script>
+
+</body>
+</html>
