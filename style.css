@@ -1182,6 +1182,26 @@ footer {
 }
 
         padding: 55px 7%;
+
+       /* Back to Home Button */
+.auth-back-button {
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 16px;
+    background: var(--navy);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.auth-back-button:hover {
+    background: var(--navy-light);
+}
     }
 }
 
