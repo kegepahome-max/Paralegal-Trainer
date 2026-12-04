@@ -2,183 +2,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign Up | Paralegal Trainer</title>
-  <link rel="stylesheet" href="style.css">
-
-  <style>
-    body {
-      margin: 0;
-      background: #f4f6f9;
-      font-family: Arial, sans-serif;
-    }
-
-    .signup-container {
-      max-width: 430px;
-      margin: 65px auto;
-      padding: 40px;
-      background: white;
-      border-radius: 14px;
-      box-shadow: 0 5px 25px rgba(0,0,0,0.08);
-    }
-
-    .signup-container h1 {
-      text-align: center;
-      color: #173b62;
-      margin-bottom: 8px;
-    }
-
-    .subtitle {
-      text-align: center;
-      color: #777;
-      margin-bottom: 30px;
-    }
-
-    .signup-container label {
-      display: block;
-      margin: 17px 0 7px;
-      font-weight: bold;
-      color: #333;
-    }
-
-    .signup-container input {
-      box-sizing: border-box;
-      width: 100%;
-      padding: 13px;
-      border: 1px solid #d5dbe3;
-      border-radius: 7px;
-      font-size: 15px;
-    }
-
-    .signup-container input:focus {
-      outline: none;
-      border-color: #173b62;
-    }
-
-    .signup-container button {
-      width: 100%;
-      margin-top: 25px;
-      padding: 14px;
-      border: none;
-      border-radius: 7px;
-      background: #173b62;
-      color: white;
-      font-size: 16px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    .signup-container button:hover {
-      background: #245580;
-    }
-
-    .login-link {
-      text-align: center;
-      margin-top: 22px;
-      color: #666;
-    }
-
-    .login-link a {
-      color: #173b62;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    #message {
-      text-align: center;
-      margin-top: 15px;
-      font-size: 14px;
-    }
-
-    @media (max-width: 550px) {
-      .signup-container {
-        margin: 30px 15px;
-        padding: 25px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Paralegal Trainer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="auth-page">
 
-  <main class="signup-container">
-    <h1>Create Your Account</h1>
-    <p class="subtitle">Join Paralegal Trainer</p>
+    <main class="auth-container">
 
-    <form id="signupForm">
+        <a href="index.html" class="auth-back">← Back to Home</a>
 
-      <label for="fullName">Full Name</label>
-      <input
-        type="text"
-        id="fullName"
-        placeholder="Enter your full name"
-        required
-      >
+        <h1>Create Your Account</h1>
+        <p class="auth-subtitle">Join Paralegal Trainer</p>
 
-      <label for="email">Email Address</label>
-      <input
-        type="email"
-        id="email"
-        placeholder="Enter your email"
-        required
-      >
+        <form id="signupForm">
 
-      <label for="password">Password</label>
-      <input
-        type="password"
-        id="password"
-        placeholder="Create a password"
-        minlength="8"
-        required
-      >
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName"
+                   placeholder="Enter your full name" required>
 
-      <label for="confirmPassword">Confirm Password</label>
-      <input
-        type="password"
-        id="confirmPassword"
-        placeholder="Enter your password again"
-        required
-      >
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
 
-      <button type="submit">Create Account</button>
+            <label for="password">Password</label>
+            <input type="password" id="password"
+                   placeholder="Create a password"
+                   minlength="8" required>
 
-      <p id="message" role="status"></p>
-    </form>
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Enter your password again" required>
 
-    <p class="login-link">
-      Already have an account?
-      <a href="login.html">Log In</a>
-    </p>
-  </main>
+            <button class="auth-button" type="submit">
+                Create Account
+            </button>
 
-  <script type="module">
-    // Account creation will be connected to Supabase
-    // after the project URL and public anon key are configured.
+            <p id="message" class="auth-message" role="status"></p>
 
-    const form = document.getElementById("signupForm");
-    const message = document.getElementById("message");
+        </form>
 
-    form.addEventListener("submit", function(event) {
-      event.preventDefault();
+        <p class="auth-footer">
+            Already have an account?
+            <a href="login.html" class="auth-link">Log In</a>
+        </p>
 
-      const name = document.getElementById("fullName").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const password = document.getElementById("password").value;
-      const confirmPassword =
-        document.getElementById("confirmPassword").value;
+    </main>
 
-      if (password !== confirmPassword) {
-        message.textContent = "Passwords do not match.";
-        message.style.color = "red";
-        return;
-      }
+    <script type="module">
+        import { createClient }
+        from "https://esm.sh/@supabase/supabase-js@2";
 
-      message.textContent =
-        "The signup design is ready. Connect Supabase to create real accounts.";
-      message.style.color = "#173b62";
-    });
-  </script>
+        // ADD YOUR SUPABASE PROJECT DETAILS HERE
+        const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+        const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+
+        const supabase = createClient(
+            SUPABASE_URL,
+            SUPABASE_ANON_KEY
+        );
+
+        const form = document.getElementById("signupForm");
+        const message = document.getElementById("message");
+
+        form.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            const name = document.getElementById("fullName").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                message.textContent = "Passwords do not match.";
+                message.style.color = "red";
+                return;
+            }
+
+            if (SUPABASE_URL.startsWith("YOUR_") ||
+                SUPABASE_ANON_KEY.startsWith("YOUR_")) {
+                message.textContent =
+                    "Supabase setup is required before registration.";
+                message.style.color = "red";
+                return;
+            }
+
+            message.textContent = "Creating your account...";
+            message.style.color = "#173b62";
+
+            const redirectUrl =
+                window.location.href.replace(/signup\.html$/, "");
+
+            const { data, error } = await supabase.auth.signUp({
+                email,
+                password,
+                options: {
+                    data: { full_name: name },
+                    emailRedirectTo: redirectUrl
+                }
+            });
+
+            if (error) {
+                message.textContent = error.message;
+                message.style.color = "red";
+                return;
+            }
+
+            message.textContent =
+                "Account created! Check your email to verify your account.";
+            message.style.color = "green";
+
+            form.reset();
+        });
+    </script>
 
 </body>
 </html>
